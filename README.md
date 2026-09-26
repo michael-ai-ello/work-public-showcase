@@ -33,6 +33,7 @@ For private code access and POC clone as an employer, please request in intervie
 - [Healthcare IT Field Services](./projects/HHC-IT-FieldServices-Work-POC.md)
 - [Telephony](./projects/telephony-work.md)
 - [CMS Basics](./projects/cms-basics-poc.md)
+- [Artitechture — Architecture Showcase](./projects/artitechture.md)
 - [Aphmorisms](./projects/aphmorism-poc.md)
 - [Jetson Local LLM Device](./projects/jetson-orin-nano-local-llm-device.md)
 - [Jetson + e-CAM86 Camera](./projects/jetson-orin-nano-econ-cam.md)
