@@ -1,4 +1,4 @@
-# Media placeholders — SwimSwam — Production Stack
+# Media placeholders — OurSwimz — Swim Team Management
 
 Add sanitized screenshots here:
 

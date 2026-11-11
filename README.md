@@ -16,9 +16,8 @@ For private code access and POC clone as an employer, please request in intervie
 ## Projects
 
 - [DOT Work](./projects/dot-work.md)
-- [SwimSwam — Production](./projects/swimswam-prod.md)
+- [OurSwimz — Swim Team Management](./projects/OurSwimz.md)
 - [Aiello Roofing](./projects/aiello-roofing-prod.md)
-- [SwimSwam — Development](./projects/swimswamzzz-dev.md)
 - [Venue Guest Playlist](./projects/venue-guests-song-requests.md)
 - [ESP32-CAM Motion Detector](./projects/esp32-cam-motion-detector.md)
 - [ESP32 Capacitive Screen](./projects/esp-capacitive-screen.md)
