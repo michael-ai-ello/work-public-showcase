@@ -39,6 +39,7 @@ For private code access and POC clone as an employer, please request in intervie
 - [Excel SQL](./projects/excel-sql-work.md)
 - [SSMS Work](./projects/ssms-work.md)
 - [Playwright Test](./projects/playwright-test.md)
+- [Generic RAG Chatbot](./projects/generic-rag-chatbot.md)
 
 ---
 
