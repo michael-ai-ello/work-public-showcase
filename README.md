@@ -40,7 +40,7 @@ For private code access and POC clone as an employer, please request in intervie
 - [SSMS Work](./projects/ssms-work.md)
 - [Playwright Test](./projects/playwright-test.md)
 - [Generic RAG Chatbot](./projects/generic-rag-chatbot.md)
-- [OnboardingPOC — HR / Candidate Onboarding](./projects/onboarding-poc.md)
+- [OnboardingPOC](./projects/onboarding-poc.md)
 
 ---
 
