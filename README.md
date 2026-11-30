@@ -15,32 +15,52 @@ For private code access and POC clone as an employer, please request in intervie
 
 ## Projects
 
-- [DOT Work](./projects/dot-work.md)
-- [OurSwimz — Swim Team Management](./projects/OurSwimz.md)
-- [Aiello Roofing](./projects/aiello-roofing-prod.md)
-- [Venue Guest Playlist](./projects/venue-guests-song-requests.md)
-- [ESP32-CAM Motion Detector](./projects/esp32-cam-motion-detector.md)
-- [ESP32 Capacitive Screen](./projects/esp-capacitive-screen.md)
-- [Subsurface Site Atlas (NETL POC)](./projects/netl-poc.md)
-- [OurSquad — Coaching Workbench](./projects/OurSquad.md)
-- [Wordddz — Vocabulary & Reading](./projects/worddd.md)
+### POC Scenario
+
+- [PsyOps Intelligence](./projects/psyops-intelligence-poc.md)
 - [Water Work — Utility](./projects/water-work.md)
 - [Grid Work — Utility](./projects/grid-work.md)
-- [PsyOps Intelligence](./projects/psyops-intelligence-poc.md)
-- [Map Asset](./projects/map-asset-work.md)
-- [Healthcare Patient Quiz/Education](./projects/HHC-Patient-Education-POC.md)
-- [Healthcare IT Field Services](./projects/HHC-IT-FieldServices-Work-POC.md)
-- [Telephony](./projects/telephony-work.md)
-- [CMS Basics](./projects/cms-basics-poc.md)
-- [Artitechture — Architecture Showcase](./projects/artitechture.md)
-- [Aphmorisms](./projects/aphmorism-poc.md)
-- [Jetson Local LLM Device](./projects/jetson-orin-nano-local-llm-device.md)
-- [Jetson + e-CAM86 Camera](./projects/jetson-orin-nano-econ-cam.md)
-- [Excel SQL](./projects/excel-sql-work.md)
-- [SSMS Work](./projects/ssms-work.md)
-- [Playwright Test](./projects/playwright-test.md)
+- [DOT Work](./projects/dot-work.md)
+- [Subsurface Site Atlas (NETL POC)](./projects/netl-poc.md)
+
+### Office Work
+
 - [Generic RAG Chatbot](./projects/generic-rag-chatbot.md)
 - [OnboardingPOC](./projects/onboarding-poc.md)
+- [Map Asset](./projects/map-asset-work.md)
+- [Telephony](./projects/telephony-work.md)
+- [Healthcare IT Field Services](./projects/HHC-IT-FieldServices-Work-POC.md)
+
+### Athletics
+
+- [OurSwimz — Swim Team Management](./projects/OurSwimz.md)
+- [OurSquad — Coaching Workbench](./projects/OurSquad.md)
+
+### Microelectronics
+
+- [ESP32 Capacitive Screen](./projects/esp-capacitive-screen.md)
+- [Jetson Local LLM Device](./projects/jetson-orin-nano-local-llm-device.md)
+- [Jetson + e-CAM86 Camera](./projects/jetson-orin-nano-econ-cam.md)
+- [ESP32-CAM Motion Detector](./projects/esp32-cam-motion-detector.md)
+
+### Showcase
+
+- [Artitechture — Architecture Showcase](./projects/artitechture.md)
+- [Aiello Roofing](./projects/aiello-roofing-prod.md)
+
+### Other
+
+- [Wordddz — Vocabulary & Reading](./projects/worddd.md)
+- [Aphmorisms](./projects/aphmorism-poc.md)
+- [Healthcare Patient Quiz/Education](./projects/HHC-Patient-Education-POC.md)
+- [Venue Guest Playlist](./projects/venue-guests-song-requests.md)
+
+### Code-Dev Reference
+
+- [CMS Basics](./projects/cms-basics-poc.md)
+- [SSMS Work](./projects/ssms-work.md)
+- [Excel SQL](./projects/excel-sql-work.md)
+- [Playwright Test](./projects/playwright-test.md)
 
 ---
 
