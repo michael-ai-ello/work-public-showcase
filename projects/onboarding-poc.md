@@ -1,4 +1,4 @@
-# OnboardingPOC — HR / Candidate Onboarding POC
+# OnboardingPOC
 
 > **Repository:** `onboarding-poc` · **Visibility:** private · **Category:** HR & Enterprise Onboarding
 
