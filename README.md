@@ -50,6 +50,7 @@ For private code access and POC clone as an employer, please request in intervie
 
 ### Other
 
+- [OwLLM — Honors Thesis Course AI](./projects/OwLLM.md)
 - [Wordddz — Vocabulary & Reading](./projects/worddd.md)
 - [Aphmorisms](./projects/aphmorism-poc.md)
 - [Healthcare Patient Quiz/Education](./projects/HHC-Patient-Education-POC.md)
